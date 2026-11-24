@@ -1,0 +1,27 @@
+{
+  "name": "cifar10-smoke",
+  "common": {
+    "dataset": "Cifar10_dir_n5_a0p1_s0_tr0p75_unbalanced",
+    "num_classes": 10,
+    "model": "cnn",
+    "batch_size": 16,
+    "global_rounds": 2,
+    "local_epochs": 1,
+    "local_learning_rate": 0.005,
+    "join_ratio": 0.6,
+    "num_clients": 5,
+    "seed": 0,
+    "deterministic": true,
+    "device": "cuda",
+    "device_id": "0",
+    "eval_gap": 1,
+    "times": 1,
+    "output_dir": "../results/smoke"
+  },
+  "runs": [
+    {"name": "smoke-fedper", "args": {"algorithm": "FedPer"}},
+    {"name": "smoke-fedas", "args": {"algorithm": "FedAS", "fedas_variant": "official"}},
+    {"name": "smoke-fedas-pg", "args": {"algorithm": "FedAS", "fedas_variant": "pg", "pg_lambda": 0.5}}
+  ]
+}
+

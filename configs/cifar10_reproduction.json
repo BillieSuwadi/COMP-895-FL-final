@@ -1,0 +1,26 @@
+{
+  "name": "cifar10-reproduction",
+  "common": {
+    "dataset": "Cifar10_dir_n20_a0p1_s0_tr0p75_unbalanced",
+    "num_classes": 10,
+    "model": "cnn",
+    "batch_size": 16,
+    "global_rounds": 40,
+    "local_epochs": 5,
+    "local_learning_rate": 0.005,
+    "join_ratio": 0.6,
+    "num_clients": 20,
+    "seed": 0,
+    "deterministic": true,
+    "device": "cuda",
+    "device_id": "0",
+    "eval_gap": 1,
+    "times": 1,
+    "output_dir": "../results/reproduction"
+  },
+  "runs": [
+    {"name": "paper-fedper-p0.6", "args": {"algorithm": "FedPer"}},
+    {"name": "paper-fedas-p0.6", "args": {"algorithm": "FedAS", "fedas_variant": "official"}}
+  ]
+}
+

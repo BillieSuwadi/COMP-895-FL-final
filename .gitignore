@@ -1,0 +1,36 @@
+# IDE and local environments
+.idea/
+.venv/
+.worktrees/
+.superpowers/
+
+# Python caches and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+
+# Downloaded/generated datasets
+dataset/Cifar10*/
+dataset/Cifar100*/
+dataset/_raw/
+dataset/**/rawdata/
+dataset/**/train/
+dataset/**/test/
+
+# Training artifacts that should not enter Git
+models/
+items/
+*.pt
+*.pth
+*.ckpt
+results/**/*.h5
+results/**/run.log
+
+# Temporary analysis output
+tmp/
+
