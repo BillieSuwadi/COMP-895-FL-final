@@ -1,0 +1,208 @@
+{
+  "algorithm": "FedAS",
+  "auto_break": false,
+  "batch_num_per_client": 2,
+  "batch_size": 16,
+  "client_drop_rate": 0.0,
+  "cuda_available": true,
+  "cuda_device_names": [
+    "NVIDIA GeForce RTX 4090"
+  ],
+  "cuda_visible_devices": "1",
+  "dataset": "Cifar10_dir_n5_a0p1_s0_tr0p75_unbalanced",
+  "deterministic": true,
+  "device": "cuda",
+  "device_id": "0",
+  "dlg_eval": false,
+  "dlg_gap": 100,
+  "dp_sigma": 0.0,
+  "eta": 1.0,
+  "eval_gap": 1,
+  "executable": "/home/biolab_374/anaconda3/envs/FL-final/bin/python",
+  "fedas_variant": "official",
+  "fine_tuning_epoch": 0,
+  "git_code_dirty": false,
+  "git_dirty": true,
+  "git_sha": "ff1c12b03e255b192d95fcaf16cc0bf2f2ca864d",
+  "global_rounds": 2,
+  "goal": "test",
+  "join_ratio": 0.6,
+  "lamda": 5,
+  "layer_idx": 2,
+  "learning_rate_decay": false,
+  "learning_rate_decay_gamma": 0.99,
+  "local_epochs": 1,
+  "local_learning_rate": 0.005,
+  "mu": 0.1,
+  "num_classes": 10,
+  "num_clients": 5,
+  "num_new_clients": 0,
+  "output_dir": "../results/smoke",
+  "partition_manifest": {
+    "Size of samples for labels in clients": [
+      [
+        [
+          0,
+          2123
+        ],
+        [
+          3,
+          2673
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          9,
+          5999
+        ]
+      ],
+      [
+        [
+          1,
+          2298
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          3324
+        ],
+        [
+          5,
+          2
+        ],
+        [
+          6,
+          52
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      [
+        [
+          2,
+          5994
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          5,
+          5952
+        ],
+        [
+          7,
+          5944
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          991
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          5992
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          7,
+          55
+        ],
+        [
+          8,
+          6000
+        ]
+      ],
+      [
+        [
+          0,
+          3876
+        ],
+        [
+          1,
+          2711
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          46
+        ],
+        [
+          6,
+          5936
+        ],
+        [
+          7,
+          1
+        ]
+      ]
+    ],
+    "alpha": 0.1,
+    "balance": false,
+    "batch_size": 16,
+    "dataset": "Cifar10",
+    "non_iid": true,
+    "num_classes": 10,
+    "num_clients": 5,
+    "partition": "dir",
+    "seed": 0,
+    "train_ratio": 0.75
+  },
+  "partition_manifest_path": "dataset/Cifar10_dir_n5_a0p1_s0_tr0p75_unbalanced/config.json",
+  "pg_lambda": 0.5,
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+  "prev": 0,
+  "privacy": false,
+  "python_version": "3.10.12",
+  "pytorch_cuda_runtime": "11.8",
+  "pytorch_version": "2.0.1",
+  "rand_percent": 80,
+  "random_join_ratio": false,
+  "resolved_run_directory": "smoke-fedas-4290006ee7dd",
+  "run_id": "smoke-fedas-4290006ee7dd",
+  "run_name": "smoke-fedas",
+  "save_folder_name": "items",
+  "seed": 0,
+  "send_slow_rate": 0.0,
+  "time_select": false,
+  "time_threthold": 10000,
+  "times": 1,
+  "train_slow_rate": 0.0,
+  "wo_global": false,
+  "wo_local": false,
+  "yxy_hyper": 20
+}

@@ -1,0 +1,554 @@
+{
+  "algorithm": "FedAS",
+  "auto_break": false,
+  "batch_num_per_client": 2,
+  "batch_size": 16,
+  "client_drop_rate": 0.0,
+  "cuda_available": true,
+  "cuda_device_names": [
+    "NVIDIA GeForce RTX 4090"
+  ],
+  "cuda_visible_devices": "1",
+  "dataset": "Cifar10_dir_n20_a0p1_s0_tr0p75_unbalanced",
+  "deterministic": true,
+  "device": "cuda",
+  "device_id": "0",
+  "dlg_eval": false,
+  "dlg_gap": 100,
+  "dp_sigma": 0.0,
+  "eta": 1.0,
+  "eval_gap": 1,
+  "executable": "/home/biolab_374/anaconda3/envs/FL-final/bin/python",
+  "fedas_variant": "pg",
+  "fine_tuning_epoch": 0,
+  "git_code_dirty": false,
+  "git_dirty": true,
+  "git_sha": "ff1c12b03e255b192d95fcaf16cc0bf2f2ca864d",
+  "global_rounds": 40,
+  "goal": "test",
+  "join_ratio": 0.2,
+  "lamda": 5,
+  "layer_idx": 2,
+  "learning_rate_decay": false,
+  "learning_rate_decay_gamma": 0.99,
+  "local_epochs": 5,
+  "local_learning_rate": 0.005,
+  "mu": 0.1,
+  "num_classes": 10,
+  "num_clients": 20,
+  "num_new_clients": 0,
+  "output_dir": "../results/pg",
+  "partition_manifest": {
+    "Size of samples for labels in clients": [
+      [
+        [
+          0,
+          1028
+        ],
+        [
+          1,
+          40
+        ],
+        [
+          3,
+          19
+        ],
+        [
+          4,
+          617
+        ],
+        [
+          8,
+          20
+        ],
+        [
+          9,
+          954
+        ]
+      ],
+      [
+        [
+          2,
+          298
+        ],
+        [
+          3,
+          783
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          359
+        ],
+        [
+          6,
+          509
+        ],
+        [
+          7,
+          831
+        ],
+        [
+          8,
+          446
+        ]
+      ],
+      [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          15
+        ],
+        [
+          5,
+          30
+        ],
+        [
+          6,
+          21
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          475
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          379
+        ],
+        [
+          6,
+          220
+        ]
+      ],
+      [
+        [
+          0,
+          1877
+        ],
+        [
+          1,
+          63
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          191
+        ],
+        [
+          4,
+          42
+        ],
+        [
+          6,
+          1020
+        ]
+      ],
+      [
+        [
+          0,
+          11
+        ],
+        [
+          1,
+          155
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          6,
+          1198
+        ],
+        [
+          8,
+          1925
+        ]
+      ],
+      [
+        [
+          1,
+          58
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          343
+        ],
+        [
+          7,
+          28
+        ],
+        [
+          8,
+          50
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          4,
+          1282
+        ],
+        [
+          5,
+          304
+        ],
+        [
+          7,
+          170
+        ],
+        [
+          8,
+          2121
+        ]
+      ],
+      [
+        [
+          0,
+          2317
+        ],
+        [
+          2,
+          271
+        ],
+        [
+          3,
+          117
+        ],
+        [
+          4,
+          79
+        ],
+        [
+          5,
+          1
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          1239
+        ]
+      ],
+      [
+        [
+          0,
+          8
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          1814
+        ],
+        [
+          9,
+          4957
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          294
+        ],
+        [
+          2,
+          186
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          6,
+          2668
+        ]
+      ],
+      [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          472
+        ],
+        [
+          5,
+          1947
+        ],
+        [
+          6,
+          19
+        ],
+        [
+          7,
+          3595
+        ]
+      ],
+      [
+        [
+          1,
+          1948
+        ],
+        [
+          3,
+          515
+        ],
+        [
+          4,
+          2777
+        ]
+      ],
+      [
+        [
+          0,
+          42
+        ],
+        [
+          1,
+          2107
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          3,
+          535
+        ],
+        [
+          4,
+          50
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          8,
+          903
+        ]
+      ],
+      [
+        [
+          0,
+          17
+        ],
+        [
+          1,
+          615
+        ],
+        [
+          2,
+          1116
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          283
+        ],
+        [
+          5,
+          1252
+        ]
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          182
+        ],
+        [
+          6,
+          173
+        ],
+        [
+          7,
+          39
+        ],
+        [
+          8,
+          520
+        ],
+        [
+          9,
+          88
+        ]
+      ],
+      [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          37
+        ],
+        [
+          5,
+          29
+        ],
+        [
+          8,
+          14
+        ]
+      ],
+      [
+        [
+          0,
+          164
+        ],
+        [
+          2,
+          4065
+        ]
+      ],
+      [
+        [
+          0,
+          527
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          6,
+          162
+        ],
+        [
+          7,
+          97
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      [
+        [
+          0,
+          5
+        ],
+        [
+          1,
+          45
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          1642
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          2078
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    ],
+    "alpha": 0.1,
+    "balance": false,
+    "batch_size": 16,
+    "dataset": "Cifar10",
+    "non_iid": true,
+    "num_classes": 10,
+    "num_clients": 20,
+    "partition": "dir",
+    "seed": 0,
+    "train_ratio": 0.75
+  },
+  "partition_manifest_path": "dataset/Cifar10_dir_n20_a0p1_s0_tr0p75_unbalanced/config.json",
+  "pg_lambda": 1.0,
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+  "prev": 0,
+  "privacy": false,
+  "python_version": "3.10.12",
+  "pytorch_cuda_runtime": "11.8",
+  "pytorch_version": "2.0.1",
+  "rand_percent": 80,
+  "random_join_ratio": false,
+  "resolved_run_directory": "pg-p0.2-l1.0-47e63e392cda",
+  "run_id": "pg-p0.2-l1.0-47e63e392cda",
+  "run_name": "pg-p0.2-l1.0",
+  "save_folder_name": "items",
+  "seed": 0,
+  "send_slow_rate": 0.0,
+  "time_select": false,
+  "time_threthold": 10000,
+  "times": 1,
+  "train_slow_rate": 0.0,
+  "wo_global": false,
+  "wo_local": false,
+  "yxy_hyper": 20
+}
